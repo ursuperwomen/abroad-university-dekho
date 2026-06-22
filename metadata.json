@@ -1,0 +1,6 @@
+{
+  "name": "Abroad University Dekho",
+  "description": "Premium counseling and study abroad portal for pursuing education at prestgious universities in China. Features enquiry registration, university databases, student blogs, visa guides, and counselor insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
